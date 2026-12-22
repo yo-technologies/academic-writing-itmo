@@ -1,0 +1,13 @@
+\ifx\FrontFile\empty
+  \ifx\FirstBodyPage\empty
+    % Временный отсчёт для вёрстки. До сдачи сверьте правила выгрузки.
+    \typeout{ITMO-DRAFT first body page unknown}
+  \else
+    \setcounter{page}{\FirstBodyPage}
+  \fi
+\else
+  \ifx\FirstBodyPage\empty\else
+    \ClassError{itmo-academic}{Choose either FrontFile or FirstBodyPage}{Check metadata.tex}
+  \fi
+  \includepdf[pages=-,pagecommand={\thispagestyle{empty}}]{\FrontFile}
+\fi

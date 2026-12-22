@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+/dist/
+/work/
+build/
+front.pdf
+*.synctex.gz
+*.aux
+*.bbl
+*.blg
+*.log
+*.toc
+*.out

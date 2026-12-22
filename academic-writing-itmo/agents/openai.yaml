@@ -1,0 +1,4 @@
+interface:
+  display_name: "НИР и ВКР ИТМО в LaTeX"
+  short_description: "Написание, сборка и проверка НИР и ВКР в LaTeX"
+  default_prompt: "Используй $academic-writing-itmo для подготовки или проверки моей НИР или ВКР в LaTeX по требованиям ИТМО."

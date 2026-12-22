@@ -1,0 +1,22 @@
+% !TeX program = xelatex
+% Фрагмент с таблицей, графиком и формулой лежит в sections/example.tex.
+% Он не входит в вашу работу. Переносите только необходимые команды.
+\documentclass{itmo-academic}
+\input{metadata}
+\begin{document}
+\input{frontmatter}
+\tableofcontents
+% При необходимости включите перечни в порядке, принятом на программе.
+% \abbreviations \input{sections/abbreviations}
+% \definitions \input{sections/terms}
+\intro
+\input{sections/intro}
+\input{sections/review}
+\input{sections/method}
+\input{sections/results}
+\conclusions
+\input{sections/conclusion}
+\bibliographystyle{itmo-refs}
+\bibliography{references}
+% \input{sections/appendices}
+\end{document}
